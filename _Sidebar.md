@@ -1,5 +1,7 @@
 ## Navigasi
 
+**THIS NAVIGATION WILL REDIRECT TO OTHER GITHUB ACCOUNT**
+
 **[Home](https://github.com/AlproITS/StrukturData/wiki)**
 
 **Modul 0**
